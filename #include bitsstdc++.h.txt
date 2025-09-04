@@ -18,8 +18,6 @@
 #define speed ios_base::sync_with_stdio(false);cin.tie(0);cout.tie(0);
 #define ll int64_t
 #define maxelementofvector *max_element(digit.begin(),digit.end());
-#define yes cout<<"YES"<<endl;
-#define no cout<<"NO"<<endl;
 using namespace std;
 void solve ()
 {
@@ -35,4 +33,5 @@ int main ()
         solve ();
     }
     return 0;
+
 }
